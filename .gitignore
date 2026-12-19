@@ -1,0 +1,29 @@
+# Gizli ortam değişkenleri (ASLA repoya yükleme!)
+.env
+.env.*
+!.env.example
+
+# Bağımlılıklar
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Veritabanı ve yedek dosyaları (sunucu/üye verileri içerir)
+data/
+backups/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.enc.json
+vatan_blacklist_*.json
+vatan_backup_*.json
+
+# İşletim sistemi & editör dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+*.tmp
